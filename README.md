@@ -25,8 +25,10 @@ The project proposal page can be accessed <a href="https://www.theodinproject.co
 
 <h2>Technologies</h2>
 
-<img src="https://jsdelivr.net" width="50" height="50" alt="HTML5" />
 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="50" />
+
+          
 
 <h2> Developer</h2>
 
